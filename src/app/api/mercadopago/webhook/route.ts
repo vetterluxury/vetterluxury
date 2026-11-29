@@ -130,7 +130,7 @@ export async function POST(request: Request) {
   }
 }
 
-const CONTACT_EMAIL_TO = process.env.CONTACT_EMAIL_TO || 'vetterluxury@gmail.com';
+const CONTACT_EMAIL_TO = process.env.CONTACT_EMAIL_TO || 'vetterluxury@vetterluxury.com.br';
 
 /**
  * Busca os itens do pedido aprovado e envia um e-mail pra loja com tudo
