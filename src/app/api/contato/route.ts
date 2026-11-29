@@ -3,7 +3,7 @@ import { createAdminClient } from '@/lib/supabase/admin';
 
 // E-mail que recebe as notificações do formulário de contato.
 // Pode trocar por variável de ambiente CONTACT_EMAIL_TO se quiser mudar sem editar código.
-const CONTACT_EMAIL_TO = process.env.CONTACT_EMAIL_TO || 'vetterluxury@gmail.com';
+const CONTACT_EMAIL_TO = process.env.CONTACT_EMAIL_TO || 'vetterluxury@vetterluxury.com.br';
 
 export async function POST(request: Request) {
   const { nome, email, telefone, mensagem } = await request.json();
