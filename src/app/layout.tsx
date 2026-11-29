@@ -16,7 +16,7 @@ const cormorant = Cormorant_Garamond({ subsets: ['latin'], weight: ['300', '400'
 const prata = Prata({ subsets: ['latin'], weight: '400', variable: '--font-prata' });
 const montserrat = Montserrat({ subsets: ['latin'], weight: ['300', '400', '500', '600'], variable: '--font-montserrat' });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.vetterluxury.com.br';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -47,10 +47,42 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+// Dados estruturados: ajudam o Google a entender o nome da marca e o endereço oficial do site.
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
+      url: siteUrl,
+      name: 'Vetter Luxury',
+      alternateName: ['VetterLuxury', 'Vetter Luxury Lingerie'],
+      inLanguage: 'pt-BR',
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${siteUrl}/#organization`,
+      name: 'Vetter Luxury',
+      url: siteUrl,
+      logo: `${siteUrl}/logo-vetter.png`,
+      email: 'vetterluxury@vetterluxury.com.br',
+      sameAs: [
+        'https://instagram.com/vetterluxury',
+        'https://www.linkedin.com/company/vetterluxury/',
+        'https://br.pinterest.com/vetterluxury/',
+      ],
+    },
+  ],
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR" className={`${cinzel.variable} ${playfair.variable} ${cormorant.variable} ${montserrat.variable} ${prata.variable}`}>
       <body className="font-body font-light text-ink bg-champagne">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <TabAttention />
         <Providers>
           <Header />
