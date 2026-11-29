@@ -127,7 +127,7 @@ export async function POST(request: Request) {
   // link de pagamento falso.
   try {
     const preferenceClient = getPreferenceClient();
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.vetterluxury.com.br';
 
     const preference = await preferenceClient.create({
       body: {
