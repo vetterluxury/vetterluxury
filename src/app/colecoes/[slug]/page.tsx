@@ -15,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: data.name,
     description: data.description ?? `Coleção ${data.name} — Vetter Luxury`,
+    alternates: { canonical: `/colecoes/${slug}` },
   };
 }
 
