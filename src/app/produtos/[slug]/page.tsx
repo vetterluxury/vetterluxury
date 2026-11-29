@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: product.name,
     description: product.description ?? `${product.name} — Vetter Luxury, lingerie exclusiva de luxo.`,
+    alternates: { canonical: `/produtos/${slug}` },
     openGraph: {
       title: product.name,
       description: product.description ?? undefined,
