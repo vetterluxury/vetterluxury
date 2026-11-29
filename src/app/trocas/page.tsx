@@ -105,7 +105,7 @@ export default function TrocasPage() {
         <p>
           WhatsApp: +55 51 99676-7044
           <br />
-          E-mail: vetterluxury@gmail.com
+          E-mail: vetterluxury@vetterluxury.com.br
         </p>
 
         <h2 className="font-heading text-xl text-marsala-dark pt-4">Reembolso</h2>
