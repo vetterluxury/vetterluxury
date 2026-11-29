@@ -52,11 +52,11 @@ export default function ContactSection() {
               </span>
               <span className="text-sm text-marsala-dark group-hover:text-gold transition-colors">+55 51 99676-7044</span>
             </a>
-            <a href="mailto:vetterluxury@gmail.com" className="flex items-center gap-4 group">
+            <a href="mailto:vetterluxury@vetterluxury.com.br" className="flex items-center gap-4 group">
               <span className="w-12 h-12 rounded-full border border-gold flex items-center justify-center text-marsala flex-shrink-0">
                 &#9993;
               </span>
-              <span className="text-sm text-marsala-dark group-hover:text-gold transition-colors">vetterluxury@gmail.com</span>
+              <span className="text-sm text-marsala-dark group-hover:text-gold transition-colors">vetterluxury@vetterluxury.com.br</span>
             </a>
             <a
               href="https://instagram.com/vetterluxury"
