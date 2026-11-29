@@ -10,4 +10,4 @@
 export const INSTAGRAM_URL = 'https://instagram.com/vetterluxury';
 export const LINKEDIN_URL = 'https://www.linkedin.com/company/vetterluxury/';
 export const PINTEREST_URL = 'https://br.pinterest.com/vetterluxury/';
-export const EMAIL = 'vetterluxury@gmail.com';
+export const EMAIL = 'vetterluxury@vetterluxury.com.br';
