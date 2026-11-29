@@ -15,6 +15,12 @@ import Newsletter from '@/components/Newsletter';
 import ContactSection from '@/components/ContactSection';
 import type { Product, Collection, Banner, Testimonial } from '@/types/database';
 
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
+
 export const revalidate = 60;
 
 export default async function HomePage() {
