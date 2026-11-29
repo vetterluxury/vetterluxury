@@ -38,8 +38,8 @@ export default function Footer() {
             <a href="https://instagram.com/vetterluxury" target="_blank" rel="noopener" className="block text-sm text-champagne/75 mb-2.5 hover:text-gold transition-colors">
               Instagram: @vetterluxury
             </a>
-            <a href="mailto:vetterluxury@gmail.com" className="block text-sm text-champagne/75 mb-2.5 hover:text-gold transition-colors">
-              vetterluxury@gmail.com
+            <a href="mailto:vetterluxury@vetterluxury.com.br" className="block text-sm text-champagne/75 mb-2.5 hover:text-gold transition-colors">
+              vetterluxury@vetterluxury.com.br
             </a>
           </div>
         </div>
