@@ -35,7 +35,7 @@ export default function PrivacidadePage() {
         <h2 className="font-heading text-xl text-marsala-dark pt-4">4. Seus direitos</h2>
         <p>
           Você pode solicitar a qualquer momento a confirmação, correção, portabilidade ou exclusão dos seus dados,
-          entrando em contato pelo e-mail vetterluxury@gmail.com.
+          entrando em contato pelo e-mail vetterluxury@vetterluxury.com.br.
         </p>
         <h2 className="font-heading text-xl text-marsala-dark pt-4">5. Segurança</h2>
         <p>
