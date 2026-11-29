@@ -54,8 +54,8 @@ export default function ContatoPage() {
             </p>
             <p className="text-sm text-marsala-dark">
               <strong>E-mail:</strong>{' '}
-              <a href="mailto:vetterluxury@gmail.com" className="underline decoration-gold underline-offset-2 hover:text-gold">
-                vetterluxury@gmail.com
+              <a href="mailto:vetterluxury@vetterluxury.com.br" className="underline decoration-gold underline-offset-2 hover:text-gold">
+                vetterluxury@vetterluxury.com.br
               </a>
             </p>
           </div>
