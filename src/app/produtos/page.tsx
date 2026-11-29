@@ -7,6 +7,7 @@ import type { Product, Category, Collection } from '@/types/database';
 export const metadata: Metadata = {
   title: 'Coleções',
   description: 'Explore as coleções exclusivas de lingerie de luxo da Vetter Luxury.',
+  alternates: { canonical: '/produtos' },
 };
 
 export const revalidate = 60;
