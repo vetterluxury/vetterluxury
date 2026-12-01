@@ -24,6 +24,15 @@ export const metadata: Metadata = {
     default: 'Vetter Luxury | Lingeries Exclusivas de Luxo',
     template: '%s | Vetter Luxury',
   },
+  // Ícone da loja (aparece na aba do navegador e nos resultados do Google).
+  // O Google pede imagens quadradas em múltiplos de 48 px.
+  icons: {
+    icon: [
+      { url: '/favicon-48x48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
   description:
     'Descubra a Vetter Luxury, referência em lingeries exclusivas que unem elegância, sensualidade e sofisticação. Uma experiência premium para mulheres que valorizam qualidade, autoestima e exclusividade.',
   openGraph: {
