@@ -18,9 +18,32 @@ export default function AdminMensagensPage() {
 
   useEffect(() => {
     async function load() {
-      const { data } = await supabase.from('site_settings').select('value').eq('key', 'contact_messages').single();
-      const list = Array.isArray(data?.value) ? (data!.value as ContactMessage[]) : [];
-      setMessages([...list].reverse()); // mais recente primeiro
+      // Mensagens novas (tabela contact_messages)
+      const { data: novas } = await supabase
+        .from('contact_messages')
+        .select('nome, email, telefone, mensagem, created_at')
+        .order('created_at', { ascending: false });
+
+      const listaNova: ContactMessage[] = (novas ?? []).map((m) => ({
+        nome: m.nome,
+        email: m.email,
+        telefone: m.telefone ?? undefined,
+        mensagem: m.mensagem,
+        sentAt: m.created_at,
+      }));
+
+      // Mensagens antigas (guardadas antes em site_settings), para não perder o histórico
+      const { data: antigas } = await supabase
+        .from('site_settings')
+        .select('value')
+        .eq('key', 'contact_messages')
+        .maybeSingle();
+      const listaAntiga = Array.isArray(antigas?.value) ? (antigas!.value as ContactMessage[]) : [];
+
+      const todas = [...listaNova, ...listaAntiga].sort(
+        (a, b) => new Date(b.sentAt).getTime() - new Date(a.sentAt).getTime()
+      ); // mais recente primeiro
+      setMessages(todas);
       setLoading(false);
     }
     load();
