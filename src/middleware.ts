@@ -52,7 +52,13 @@ export async function middleware(request: NextRequest) {
 
   const path = request.nextUrl.pathname;
   const isAdminRoute = path.startsWith('/admin');
-  const isAccountRoute = path.startsWith('/conta') || path.startsWith('/favoritos');
+  // Atenção: comparar o caminho exato ('/conta') ou com barra ('/conta/'), senão '/contato'
+  // (página pública de contato) também seria tratada como área do cliente e pediria login.
+  const isAccountRoute =
+    path === '/conta' ||
+    path.startsWith('/conta/') ||
+    path === '/favoritos' ||
+    path.startsWith('/favoritos/');
 
   if ((isAdminRoute || isAccountRoute) && !user) {
     const redirectUrl = new URL('/login', request.url);
